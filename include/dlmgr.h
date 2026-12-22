@@ -3,7 +3,7 @@
 #include <stddef.h>
 
 #define DL_PORT      5837
-#define DL_VERSION   "0.1.0"
+#define DL_VERSION   "0.1.1"
 #define DL_TITLE_ID  "DLMG00001"
 
 #define MAX_SEG 8
